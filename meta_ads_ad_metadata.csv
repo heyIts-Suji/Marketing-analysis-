@@ -1,0 +1,73 @@
+ad_id,campaign_id,adset_id,ad_name,format,creative_type,audience,headline
+AD010101,C001,AS0101,UGC Video Creative 1,Video,UGC Video,Broad,A Better Way to Generate Leads
+AD010102,C001,AS0101,Testimonial Creative 2,Video,Testimonial,Broad,Turn More Clicks Into Customers
+AD010103,C001,AS0101,Product Demo Creative 3,Video,Product Demo,Broad,Book More Sales Calls
+AD010201,C001,AS0102,Testimonial Creative 1,Video,Testimonial,Interest,A Better Way to Generate Leads
+AD010202,C001,AS0102,Product Demo Creative 2,Video,Product Demo,Interest,Stop Wasting Ad Spend
+AD010203,C001,AS0102,Static Image Creative 3,Image,Static Image,Interest,Get More Qualified Leads
+AD010301,C001,AS0103,Product Demo Creative 1,Video,Product Demo,Lookalike,A Better Way to Generate Leads
+AD010302,C001,AS0103,Static Image Creative 2,Image,Static Image,Lookalike,Get More Qualified Leads
+AD010303,C001,AS0103,Carousel Creative 3,Carousel,Carousel,Lookalike,See How It Works
+AD020101,C002,AS0201,Product Demo Creative 1,Video,Product Demo,Interest,Scale Without Guesswork
+AD020102,C002,AS0201,Static Image Creative 2,Image,Static Image,Interest,A Better Way to Generate Leads
+AD020103,C002,AS0201,Carousel Creative 3,Carousel,Carousel,Interest,Turn More Clicks Into Customers
+AD020201,C002,AS0202,Static Image Creative 1,Image,Static Image,Lookalike,Get More Qualified Leads
+AD020202,C002,AS0202,Carousel Creative 2,Carousel,Carousel,Lookalike,Get More Qualified Leads
+AD020203,C002,AS0202,UGC Video Creative 3,Video,UGC Video,Lookalike,See How It Works
+AD020301,C002,AS0203,Carousel Creative 1,Carousel,Carousel,Retargeting,Grow Your Business Faster
+AD020302,C002,AS0203,UGC Video Creative 2,Video,UGC Video,Retargeting,Book More Sales Calls
+AD020303,C002,AS0203,Testimonial Creative 3,Video,Testimonial,Retargeting,Turn More Clicks Into Customers
+AD030101,C003,AS0301,Carousel Creative 1,Carousel,Carousel,Lookalike,See How It Works
+AD030102,C003,AS0301,UGC Video Creative 2,Video,UGC Video,Lookalike,Get More Qualified Leads
+AD030103,C003,AS0301,Testimonial Creative 3,Video,Testimonial,Lookalike,Stop Wasting Ad Spend
+AD030201,C003,AS0302,UGC Video Creative 1,Video,UGC Video,Retargeting,Book More Sales Calls
+AD030202,C003,AS0302,Testimonial Creative 2,Video,Testimonial,Retargeting,A Better Way to Generate Leads
+AD030203,C003,AS0302,Product Demo Creative 3,Video,Product Demo,Retargeting,Turn More Clicks Into Customers
+AD030301,C003,AS0303,Testimonial Creative 1,Video,Testimonial,Broad,Book More Sales Calls
+AD030302,C003,AS0303,Product Demo Creative 2,Video,Product Demo,Broad,Scale Without Guesswork
+AD030303,C003,AS0303,Static Image Creative 3,Image,Static Image,Broad,Grow Your Business Faster
+AD040101,C004,AS0401,Testimonial Creative 1,Video,Testimonial,Retargeting,Stop Wasting Ad Spend
+AD040102,C004,AS0401,Product Demo Creative 2,Video,Product Demo,Retargeting,Stop Wasting Ad Spend
+AD040103,C004,AS0401,Static Image Creative 3,Image,Static Image,Retargeting,Grow Your Business Faster
+AD040201,C004,AS0402,Product Demo Creative 1,Video,Product Demo,Broad,Book More Sales Calls
+AD040202,C004,AS0402,Static Image Creative 2,Image,Static Image,Broad,A Better Way to Generate Leads
+AD040203,C004,AS0402,Carousel Creative 3,Carousel,Carousel,Broad,Grow Your Business Faster
+AD040301,C004,AS0403,Static Image Creative 1,Image,Static Image,Interest,Grow Your Business Faster
+AD040302,C004,AS0403,Carousel Creative 2,Carousel,Carousel,Interest,Scale Without Guesswork
+AD040303,C004,AS0403,UGC Video Creative 3,Video,UGC Video,Interest,Book More Sales Calls
+AD050101,C005,AS0501,Static Image Creative 1,Image,Static Image,Broad,Stop Wasting Ad Spend
+AD050102,C005,AS0501,Carousel Creative 2,Carousel,Carousel,Broad,Turn More Clicks Into Customers
+AD050103,C005,AS0501,UGC Video Creative 3,Video,UGC Video,Broad,Grow Your Business Faster
+AD050201,C005,AS0502,Carousel Creative 1,Carousel,Carousel,Interest,Scale Without Guesswork
+AD050202,C005,AS0502,UGC Video Creative 2,Video,UGC Video,Interest,Scale Without Guesswork
+AD050203,C005,AS0502,Testimonial Creative 3,Video,Testimonial,Interest,Get More Qualified Leads
+AD050301,C005,AS0503,UGC Video Creative 1,Video,UGC Video,Lookalike,Turn More Clicks Into Customers
+AD050302,C005,AS0503,Testimonial Creative 2,Video,Testimonial,Lookalike,Turn More Clicks Into Customers
+AD050303,C005,AS0503,Product Demo Creative 3,Video,Product Demo,Lookalike,Turn More Clicks Into Customers
+AD060101,C006,AS0601,UGC Video Creative 1,Video,UGC Video,Interest,Turn More Clicks Into Customers
+AD060102,C006,AS0601,Testimonial Creative 2,Video,Testimonial,Interest,Grow Your Business Faster
+AD060103,C006,AS0601,Product Demo Creative 3,Video,Product Demo,Interest,Grow Your Business Faster
+AD060201,C006,AS0602,Testimonial Creative 1,Video,Testimonial,Lookalike,Scale Without Guesswork
+AD060202,C006,AS0602,Product Demo Creative 2,Video,Product Demo,Lookalike,Book More Sales Calls
+AD060203,C006,AS0602,Static Image Creative 3,Image,Static Image,Lookalike,See How It Works
+AD060301,C006,AS0603,Product Demo Creative 1,Video,Product Demo,Retargeting,Grow Your Business Faster
+AD060302,C006,AS0603,Static Image Creative 2,Image,Static Image,Retargeting,Grow Your Business Faster
+AD060303,C006,AS0603,Carousel Creative 3,Carousel,Carousel,Retargeting,Turn More Clicks Into Customers
+AD070101,C007,AS0701,Product Demo Creative 1,Video,Product Demo,Lookalike,Stop Wasting Ad Spend
+AD070102,C007,AS0701,Static Image Creative 2,Image,Static Image,Lookalike,Grow Your Business Faster
+AD070103,C007,AS0701,Carousel Creative 3,Carousel,Carousel,Lookalike,See How It Works
+AD070201,C007,AS0702,Static Image Creative 1,Image,Static Image,Retargeting,Stop Wasting Ad Spend
+AD070202,C007,AS0702,Carousel Creative 2,Carousel,Carousel,Retargeting,Turn More Clicks Into Customers
+AD070203,C007,AS0702,UGC Video Creative 3,Video,UGC Video,Retargeting,Scale Without Guesswork
+AD070301,C007,AS0703,Carousel Creative 1,Carousel,Carousel,Broad,Get More Qualified Leads
+AD070302,C007,AS0703,UGC Video Creative 2,Video,UGC Video,Broad,Scale Without Guesswork
+AD070303,C007,AS0703,Testimonial Creative 3,Video,Testimonial,Broad,Turn More Clicks Into Customers
+AD080101,C008,AS0801,Carousel Creative 1,Carousel,Carousel,Retargeting,See How It Works
+AD080102,C008,AS0801,UGC Video Creative 2,Video,UGC Video,Retargeting,Scale Without Guesswork
+AD080103,C008,AS0801,Testimonial Creative 3,Video,Testimonial,Retargeting,Scale Without Guesswork
+AD080201,C008,AS0802,UGC Video Creative 1,Video,UGC Video,Broad,A Better Way to Generate Leads
+AD080202,C008,AS0802,Testimonial Creative 2,Video,Testimonial,Broad,Grow Your Business Faster
+AD080203,C008,AS0802,Product Demo Creative 3,Video,Product Demo,Broad,Grow Your Business Faster
+AD080301,C008,AS0803,Testimonial Creative 1,Video,Testimonial,Interest,Scale Without Guesswork
+AD080302,C008,AS0803,Product Demo Creative 2,Video,Product Demo,Interest,Get More Qualified Leads
+AD080303,C008,AS0803,Static Image Creative 3,Image,Static Image,Interest,Turn More Clicks Into Customers
